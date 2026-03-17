@@ -49,7 +49,6 @@ def pytest_runtest_makereport(item, call):
             driver.save_screenshot(screenshot_path)
             print(f"\n[Screenshot saved] {screenshot_path}")
 
-            # інтеграція зі звітом pytest-html
             html_plugin = item.config.pluginmanager.getplugin("html")
             if html_plugin is not None:
                 extra = getattr(rep, "extra", [])
